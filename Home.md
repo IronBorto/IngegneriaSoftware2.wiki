@@ -11,6 +11,6 @@ For example if you are in a foreign country and you want to know something about
 # Main Features
 There are four searching categories:
 * "Place": 
-* jk
-* k
-* j
+* "People":
+* "Work of Art":
+* "Animal or Plant":
