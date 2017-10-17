@@ -1,4 +1,4 @@
-Welcome to pur SE2 Project!
+Welcome to our SE2 Project!
 
 * [Acceptance Strategy](https://github.com/IronBorto/IngegneriaSoftware2/wiki/Acceptance-Strategy)
 * [Features](https://github.com/IronBorto/IngegneriaSoftware2/wiki/Features)
