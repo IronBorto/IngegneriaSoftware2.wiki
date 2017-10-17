@@ -41,4 +41,4 @@ First of all, we will develop our web-app in two main workflows:
 * The backend will try to analyse the Google APIs, that we will use, and understand how to extrapolate the needed data from the results of the APIs (from the json files). 
 * The frontend will provide an HTML web-site using a perceptive design, with simple and clear interface, that initially will be static. <br>
 
-In the second phase the two workflows will merge into a dynamic web-site and integrate all the features in a simple useful material design.
+In the second phase the two workflows will merge into a dynamic web-site and integrate all the features in a material design.
