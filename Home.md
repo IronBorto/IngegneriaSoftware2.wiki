@@ -1,4 +1,4 @@
-Welcome to our Project!
+Welcome! <br>
 This is our project for '[Software Engineering 2](https://sites.google.com/a/unitn.it/software-engineering-ii---designing-applications-that-matter/project)' course, taught by prof. Casati. <br>
 
 * [Acceptance Strategy](https://github.com/IronBorto/IngegneriaSoftware2/wiki/Acceptance-Strategy)
