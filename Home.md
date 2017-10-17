@@ -35,3 +35,9 @@ It gives us all the data to give to the user the most satisfying details of the 
 ### AngularJS: 
 HTML is great for declaring static documents, but it falters when we try to use it for declaring dynamic views in web-applications. AngularJS lets you extend HTML vocabulary for your application. The resulting environment is extraordinarily expressive, readable, and quick to develop. <br>
 We decided to use it for its simplicity in including HTML and JS code, in addition to be one of the most used web-programming framework.  
+
+# Plan
+First of all, we will develop our web-app in two main workflows: 
+* The backend will try to analyse the Google APIs, that we will use, and understand how to extrapolate the needed data from the results of the APIs (from the json files). 
+* The frontend will provide an HTML web-site using a perceptive design, with simple and clear interface, that initially will be static. 
+In the second phase the two workflows will merge into a dynamic web-site and integrate all the features in a simple beautiful useful design.
