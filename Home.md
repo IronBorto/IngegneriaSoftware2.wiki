@@ -1,5 +1,6 @@
 * Acceptance Strategy
 * Features
+* Components/Architecture
 
 # Team Role
 * **Adriano Bucella** (174313): Frontend.
