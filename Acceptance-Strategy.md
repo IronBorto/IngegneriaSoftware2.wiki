@@ -1,5 +1,4 @@
 # Motivation
-This is our project for '[Software Engineering 2](https://sites.google.com/a/unitn.it/software-engineering-ii---designing-applications-that-matter/project)' course, taught by prof. Casati. <br>
 We decided to build a web-app called "Where have I seen this before?" based mainly on the Google Cloud Vision API, which is an API that analyses pictures and give us a lot of data on that picture. <br>
 So our app is develop to understand the results from the API and provide the needed information to the user. <br>
 This service is intended for everyone, with no age, sex or occupation restrictions.
