@@ -6,6 +6,13 @@ This service is intended for everyone, with no age, sex or occupation restrictio
 In order to provide a perceptive design, we outlined a simple and clear interface, only made by four buttons (one per category). <br>
 Nowadays people lives in close contact with pictures (e.g. on Facebook, Instagram, etc.), therefore our web-app is a useful tool to figure out what's the subject of the picture and it gives the most important information about it.
 
+# Team Role
+* Adriano Bucella (174313): Frontend.
+* Carlo Toniatti (176140): Backend.
+* Luca Zappini (): Backend.
+* Michele Bortolotti (): Frontend.
+* Sebastian Fleaca (): Graphics and Database-management.
+
 # User Stories
 In the weekend Marco went to the mountains for the first time and he didn’t know the local fauna. During his hiking he found an animal that he had never seen and he take a picture of it. Back to home he want to know what animal it was, so Marco opens his favourite browser, goes to wherehaveiseenthisbefore.com and he submits the photo in the “Animals” section. The web site then responds that the animal in the picture was a roe deer and it gives him all the details.
 
