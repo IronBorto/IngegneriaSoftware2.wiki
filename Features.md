@@ -7,5 +7,5 @@ There are four searching categories:
 
 # Other Features
 We keep track of the user's searching and we display to the user the most popular pictures of the moment.
-We are thinking how to use that for other features, for the moment we just display the pictures in the homepage and in the different categories.
+We are thinking how to use that for other features, for the moment we just display the pictures in the homepage and in the different categories. <br>
 Another features that we are evaluating is the possibility to scan brand's pictures.
