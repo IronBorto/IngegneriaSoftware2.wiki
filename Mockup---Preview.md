@@ -26,3 +26,5 @@ As in the homepage, when the user clicks on a popular picture, the web-app will 
 The result page will display to the user the results, that may change based on category choice and on the picture uploaded.
 
 ![leone](https://github.com/IronBorto/IngegneriaSoftware2/blob/master/Immagini%20wiki/leone.jpg)
+
+Link to mockup: [Complete Mockup](https://github.com/IronBorto/IngegneriaSoftware2/blob/master/Where%20have%20I%20seen%20this.pdf)
