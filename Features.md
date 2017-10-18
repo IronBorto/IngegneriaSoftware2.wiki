@@ -6,3 +6,6 @@ There are four searching categories:
 * **"Animal":** in this section our web-app try to detect animals in the pictures. We suggest to insert just animals.
 
 # Other Features
+We keep track of the user's searching and we display to the user the most popular pictures of the moment.
+We are thinking how to use that for other features, for the moment we just display the pictures in the homepage and in the different categories.
+Another features that we are evaluating is the possibility to scan brand's pictures.
