@@ -12,10 +12,10 @@ We decided to use it for its simplicity in including HTML and JS code, in additi
 DBpedia is a crowd-sourced community effort to extract structured information from Wikipedia and make this information available on the Web. DBpedia allows you to ask sophisticated queries against Wikipedia, and to link the different data sets on the Web to Wikipedia data. <br>
 Knowledge bases are playing an increasingly important role in enhancing the intelligence of Web and enterprise search and in supporting information integration.  <br>
 The DBpedia knowledge base has several advantages over existing knowledge bases: it covers many domains; it represents real community agreement; it automatically evolves as Wikipedia changes, and it is truly multilingual. The DBpedia knowledge base allows you to ask quite surprising queries against Wikipedia. <br>
-Our web-app queries DBpedia to give us information for all the categories but Animals.
+Our web-app queries DBpedia to give us information for all the categories but Animal.
 ## EOL API: 
 Encyclopedia Of Life API's knowledge of the many life-forms on Earth - of animals, plants, fungi, protists and bacteria - is scattered around the world in books, journals, databases, websites, specimen collections, and in the minds of people everywhere. <br>
-Thanks to this API we gather all the details about animals to provide clear results to the user in the Animals category.
+Thanks to this API we gather all the details about animals to provide clear results to the user in the Animal category.
 
 
 
