@@ -16,3 +16,4 @@ Waffle is a project management tool powered by our GitHub Issues and Pull Reques
 Interact with our Issues and Pull Requests in the form of cards on a board. We can plan, organise, and track work together as a team in a view that works for everyone. <br>
 
 ![Waffle](https://github.com/IronBorto/IngegneriaSoftware2/blob/master/Immagini%20wiki/Waffle.jpg)
+[Waffle Link](https://waffle.io/IronBorto/IngegneriaSoftware2)
