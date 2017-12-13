@@ -9,4 +9,4 @@ This is our project for '[Software Engineering 2](https://sites.google.com/a/uni
 * [Plan](https://github.com/IronBorto/IngegneriaSoftware2/wiki/Plan)
 
 Link to Apiary: https://app.apiary.io/rosatiunitn <br>
-Link to Heroku:
+Link to Heroku: https://protected-falls-27019.herokuapp.com
