@@ -7,6 +7,7 @@ This is our project for '[Software Engineering 2](https://sites.google.com/a/uni
 * [Features](https://github.com/IronBorto/IngegneriaSoftware2/wiki/Features)
 * [Mockup - Preview](https://github.com/IronBorto/IngegneriaSoftware2/wiki/Mockup---Preview)
 * [Plan](https://github.com/IronBorto/IngegneriaSoftware2/wiki/Plan)
+* [Future Implementations](https://github.com/IronBorto/IngegneriaSoftware2/wiki/Future-Implementations)
 
 Link to Apiary: https://app.apiary.io/rosatiunitn <br>
 Link to Heroku: https://protected-falls-27019.herokuapp.com
