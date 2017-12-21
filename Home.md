@@ -10,4 +10,4 @@ This is our project for '[Software Engineering 2](https://sites.google.com/a/uni
 * [Future Implementations](https://github.com/IronBorto/IngegneriaSoftware2/wiki/Future-Implementations)
 
 Link to Apiary: https://app.apiary.io/rosatiunitn <br>
-Link to Heroku: https://protected-falls-27019.herokuapp.com
+Link to Heroku: https://where-have-i-seen-this-before.herokuapp.com
